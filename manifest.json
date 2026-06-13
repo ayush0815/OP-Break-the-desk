@@ -1,0 +1,10 @@
+{
+  "name": "Operation Break The Desk",
+  "short_name": "OBTD",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#071b0f",
+  "theme_color": "#5f742f",
+  "orientation": "portrait-primary",
+  "icons": []
+}
